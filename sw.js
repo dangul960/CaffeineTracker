@@ -1,4 +1,4 @@
-const CACHE='halflife-v10';
+const CACHE='halflife-v11';
 const ROOT=new URL('./',self.location.href);
 const url=p=>new URL(p,ROOT).href;
 const FILES=['index.html','manifest.json','icon-192.png','icon-512.png'];
